@@ -11,7 +11,10 @@
   "description": "",
   "type": "module",
   "dependencies": {
-    "@google/adk": "^1.1.0"
+    "@google/adk": "^1.1.0",
+    "axios": "^1.16.1",
+    "geo-tz": "^8.1.7",
+    "luxon": "^3.7.2"
   },
   "devDependencies": {
     "@google/adk-devtools": "^1.1.0"
